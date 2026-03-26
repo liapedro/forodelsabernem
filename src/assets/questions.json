@@ -1,0 +1,407 @@
+[
+  {
+    "id": "c1",
+    "name": "Saberes y Pensamiento Científico",
+    "questions": [
+      {
+        "id": "q1",
+        "value": 100,
+        "type": "opcion_multiple",
+        "contexto": "Durante una práctica de laboratorio, los alumnos observan que al mezclar vinagre con bicarbonato de sodio se producen burbujas y la temperatura del recipiente disminuye ligeramente.",
+        "pregunta": "¿Qué tipo de fenómeno representa esta observación?",
+        "opciones": [
+          "Un cambio físico reversible",
+          "Una reacción química endotérmica",
+          "Una mezcla homogénea",
+          "Un proceso de filtración"
+        ],
+        "respuesta_correcta": "Una reacción química endotérmica",
+        "explicacion": "Es una reacción química porque se forma una nueva sustancia (gas carbónico) y es endotérmica porque absorbe calor, enfriando el recipiente."
+      },
+      {
+        "id": "q2",
+        "value": 200,
+        "type": "opcion_multiple",
+        "contexto": "En una huerta comunitaria escolar, los estudiantes deciden sembrar frijol y maíz juntos, siguiendo la técnica tradicional de la milpa.",
+        "pregunta": "¿Cuál es la principal ventaja biológica de esta asociación de cultivos?",
+        "opciones": [
+          "El maíz proporciona nitrógeno al suelo para el frijol.",
+          "Ambas plantas compiten y crecen más rápido.",
+          "El frijol fija nitrógeno en el suelo que beneficia al maíz.",
+          "Evita totalmente la presencia de insectos en la huerta."
+        ],
+        "respuesta_correcta": "El frijol fija nitrógeno en el suelo que beneficia al maíz.",
+        "explicacion": "Las leguminosas como el frijol tienen bacterias simbióticas en sus raíces que fijan el nitrógeno del aire, enriqueciendo el suelo para otras plantas."
+      },
+      {
+        "id": "q3",
+        "value": 300,
+        "type": "opcion_multiple",
+        "contexto": "Para calcular la cantidad de pintura necesaria para un mural escolar de forma rectangular, el profesor pide medir la base (4 metros) y la altura (2.5 metros).",
+        "pregunta": "¿Cuál es el área total que se va a pintar?",
+        "opciones": [
+          "6.5 metros cuadrados",
+          "10 metros cuadrados",
+          "13 metros cuadrados",
+          "8 metros cuadrados"
+        ],
+        "respuesta_correcta": "10 metros cuadrados",
+        "explicacion": "El área de un rectángulo se calcula multiplicando la base por la altura: 4 m * 2.5 m = 10 m²."
+      },
+      {
+        "id": "q4",
+        "value": 400,
+        "type": "opcion_multiple",
+        "contexto": "Al analizar las estadísticas de consumo de agua en la comunidad, los alumnos notan que en verano el gasto mensual promedio por familia es de 15,000 litros, mientras que en invierno es de 10,000 litros.",
+        "pregunta": "¿Qué porcentaje representa el incremento del consumo en verano respecto al invierno?",
+        "opciones": [
+          "50%",
+          "33.3%",
+          "5000%",
+          "15%"
+        ],
+        "respuesta_correcta": "50%",
+        "explicacion": "El aumento es de 5,000 litros. Con respecto a la base de invierno (10,000L), 5,000 es la mitad, es decir, el 50%."
+      },
+      {
+        "id": "q5",
+        "value": 500,
+        "type": "opcion_multiple",
+        "contexto": "Un modelo del sistema solar a escala muestra que la Tierra está a 150 millones de kilómetros del Sol, distancia conocida como Unidad Astronómica (UA).",
+        "pregunta": "Si un planeta imaginario estuviera a 3 UA del Sol, ¿A qué distancia en kilómetros se encontraría?",
+        "opciones": [
+          "300 millones de kilómetros",
+          "450 millones de kilómetros",
+          "153 millones de kilómetros",
+          "45 millones de kilómetros"
+        ],
+        "respuesta_correcta": "450 millones de kilómetros",
+        "explicacion": "Una UA equivale a 150 millones de km. Multiplicando 3 * 150 millones, obtenemos 450 millones de kilómetros."
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "name": "Lenguajes",
+    "questions": [
+      {
+        "id": "q6",
+        "value": 100,
+        "type": "opcion_multiple",
+        "contexto": "Lee el siguiente fragmento del poema 'La Suave Patria' de Ramón López Velarde: 'Patria, tu superficie es el maíz, tus minas el palacio del Rey de Oros...'",
+        "pregunta": "¿Qué figura retórica se utiliza principalmente en estos versos?",
+        "opciones": [
+          "Metáfora",
+          "Símil o comparación",
+          "Onomatopeya",
+          "Hipérbaton"
+        ],
+        "respuesta_correcta": "Metáfora",
+        "explicacion": "Sustituye un término real por uno imaginario sin usar nexos como 'cual' o 'como'."
+      },
+      {
+        "id": "q7",
+        "value": 200,
+        "type": "opcion_multiple",
+        "contexto": "Los alumnos de tercero de secundaria organizan un panel de discusión sobre el impacto de las redes sociales en la convivencia.",
+        "pregunta": "¿Cuál es la función principal de un moderador en un panel de discusión?",
+        "opciones": [
+          "Imponer su opinión personal sobre el tema.",
+          "Dar la palabra de forma equitativa y mantener el orden del debate.",
+          "Escribir las conclusiones finales en la pizarra.",
+          "Interrumpir constantemente a los panelistas."
+        ],
+        "respuesta_correcta": "Dar la palabra de forma equitativa y mantener el orden del debate.",
+        "explicacion": "El moderador asegura que el diálogo sea respetuoso, fluido y se ciña al tiempo y tema establecido."
+      },
+      {
+        "id": "q8",
+        "value": 300,
+        "type": "opcion_multiple",
+        "contexto": "En la clase de artes, los estudiantes analizan el mural 'Epopeya del pueblo mexicano' de Diego Rivera ubicado en Palacio Nacional.",
+        "pregunta": "¿Qué función principal cumple el muralismo mexicano como lenguaje artístico?",
+        "opciones": [
+          "Decorar exclusivamente casas de personas adineradas.",
+          "Comunicar la historia e identidad nacional de forma pública y accesible.",
+          "Ocultar mensajes secretos contra el gobierno de la época.",
+          "Imitar las corrientes artísticas del renacimiento europeo puro."
+        ],
+        "respuesta_correcta": "Comunicar la historia e identidad nacional de forma pública y accesible.",
+        "explicacion": "El muralismo buscó educar visualmente al pueblo sobre sus raíces, luchas sociales y valores culturales tras la Revolución."
+      },
+      {
+        "id": "q9",
+        "value": 400,
+        "type": "opcion_multiple",
+        "contexto": "En México existen diversas lenguas originarias como el Náhuatl, Maya, Zapoteco, entre otras. Actualmente, un reportaje señala que muchas están en riesgo de desaparecer.",
+        "pregunta": "¿Por qué es importante preservar las lenguas indígenas desde la perspectiva de la diversidad cultural?",
+        "opciones": [
+          "Porque son la única forma de comunicarse en los estados del sur.",
+          "Porque cada lengua contiene una cosmovisión y saberes únicos de la humanidad.",
+          "Para poder traducir mejor los libros de texto al inglés.",
+          "Porque facilitan el aprendizaje de la programación informática."
+        ],
+        "respuesta_correcta": "Porque cada lengua contiene una cosmovisión y saberes únicos de la humanidad.",
+        "explicacion": "Una lengua no es solo un código de palabras, es la forma en que una cultura entiende, nombra y se relaciona con su mundo."
+      },
+      {
+        "id": "q10",
+        "value": 500,
+        "type": "opcion_multiple",
+        "contexto": "Al leer la noticia: 'El cabildo aprobó por unanimidad el presupuesto para la reparación del drenaje en la colonia Centro', un estudiante no comprende la palabra 'unanimidad'.",
+        "pregunta": "¿Cuál es el significado de 'unanimidad' en este contexto?",
+        "opciones": [
+          "Que la decisión fue rechazada por la mayoría.",
+          "Que solo una persona tomó la decisión.",
+          "Que hubo un gran debate antes de votar.",
+          "Que todos los presentes estuvieron de acuerdo en la decisión."
+        ],
+        "respuesta_correcta": "Que todos los presentes estuvieron de acuerdo en la decisión.",
+        "explicacion": "La unanimidad implica que todos comparten la misma opinión o voto, sin votos en contra ni abstenciones."
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "name": "Ética, Naturaleza y Sociedades",
+    "questions": [
+      {
+        "id": "q11",
+        "value": 100,
+        "type": "opcion_multiple",
+        "contexto": "Durante la Independencia de México, Miguel Hidalgo proclamó un decreto fundamental en Guadalajara a finales de 1810.",
+        "pregunta": "¿Cuál fue el principal mandato social de dicho decreto?",
+        "opciones": [
+          "La separación de la Iglesia y el Estado.",
+          "La abolición de la esclavitud.",
+          "La promulgación de la primera Constitución.",
+          "La creación del Ejército Trigarante."
+        ],
+        "respuesta_correcta": "La abolición de la esclavitud.",
+        "explicacion": "Hidalgo ordenó la libertad de los esclavos bajo pena de muerte a quienes no cumplieran, siendo un avance fundamental en derechos humanos."
+      },
+      {
+        "id": "q12",
+        "value": 200,
+        "type": "opcion_multiple",
+        "contexto": "En una asamblea comunitaria, los vecinos discuten sobre la escasez de agua y planean reforestar el monte cercano a los manantiales.",
+        "pregunta": "¿Qué relación geográfica/ambiental justifica esta decisión?",
+        "opciones": [
+          "Los árboles atraen a las nubes magnéticamente.",
+          "La vegetación ayuda a que el agua de lluvia se infiltre en el subsuelo recargando los mantos acuíferos.",
+          "Las raíces de los árboles bombean agua desde el centro de la tierra.",
+          "La reforestación elimina la evaporación del agua superficial."
+        ],
+        "respuesta_correcta": "La vegetación ayuda a que el agua de lluvia se infiltre en el subsuelo recargando los mantos acuíferos.",
+        "explicacion": "Los bosques funcionan como esponjas que retienen la humedad y permiten la infiltración, vital para los manantiales."
+      },
+      {
+        "id": "q13",
+        "value": 300,
+        "type": "opcion_multiple",
+        "contexto": "La Declaración Universal de los Derechos Humanos establece que toda persona tiene derecho a la educación, al trabajo y a la libre expresión.",
+        "pregunta": "¿Cuál es la característica principal de los Derechos Humanos?",
+        "opciones": [
+          "Son universales, inalienables e indivisibles para todas las personas.",
+          "Se aplican solo a ciudadanos mayores de 18 años.",
+          "Pueden ser cancelados si alguien comete un delito menor.",
+          "Dependen del país donde se haya nacido."
+        ],
+        "respuesta_correcta": "Son universales, inalienables e indivisibles para todas las personas.",
+        "explicacion": "Pertenecen a toda persona por su condición humana, no se pueden quitar ni separar unos de otros."
+      },
+      {
+        "id": "q14",
+        "value": 400,
+        "type": "opcion_multiple",
+        "contexto": "El artículo 3° de la Constitución Mexicana define los principios rectores de la educación en el país.",
+        "pregunta": "Según este artículo, además de obligatoria y laica, ¿cómo debe ser la educación pública?",
+        "opciones": [
+          "Religiosa y tradicional.",
+          "Privatizada y selectiva.",
+          "Gratuita, inclusiva y con enfoque de derechos humanos y bienestar.",
+          "Opcional solo para zonas urbanas."
+        ],
+        "respuesta_correcta": "Gratuita, inclusiva y con enfoque de derechos humanos y bienestar.",
+        "explicacion": "Estos principios garantizan que todas y todos tengan acceso a una educación orientada al bienestar común equitativamente."
+      },
+      {
+        "id": "q15",
+        "value": 500,
+        "type": "opcion_multiple",
+        "contexto": "A mediados del siglo XIX, las Leyes de Reforma impulsadas por Benito Juárez marcaron un antes y un después en la organización administrativa de México.",
+        "pregunta": "¿Qué institución civil se creó como resultado directo de estas leyes para registrar nacimientos y matrimonios?",
+        "opciones": [
+          "El Instituto Nacional Electoral (INE)",
+          "El Registro Civil",
+          "La Secretaría de Educación Pública (SEP)",
+          "La Suprema Corte de Justicia"
+        ],
+        "respuesta_correcta": "El Registro Civil",
+        "explicacion": "Antes de la Ley del Registro Civil, estos registros (nacimientos, matrimonios y defunciones) eran controlados exclusivamente por la Iglesia Católica."
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "name": "De lo Humano y lo Comunitario",
+    "questions": [
+      {
+        "id": "q16",
+        "value": 100,
+        "type": "opcion_multiple",
+        "contexto": "Sofía siente mucha presión por entregar sus tareas y ayudar en casa. Últimamente no duerme bien y se irrita con facilidad.",
+        "pregunta": "¿Qué estrategia es adecuada para favorecer su bienestar socioemocional?",
+        "opciones": [
+          "Ignorar sus emociones hasta que desaparezcan.",
+          "Confrontar a todos los que la rodean.",
+          "Dormir menos para tener más tiempo de trabajar.",
+          "Identificar sus emociones, organizarse y pedir ayuda emocional u operativa."
+        ],
+        "respuesta_correcta": "Identificar sus emociones, organizarse y pedir ayuda emocional u operativa.",
+        "explicacion": "Reconocer el estrés y buscar apoyo es un paso clave en la autorregulación y el autocuidado emocional."
+      },
+      {
+        "id": "q17",
+        "value": 200,
+        "type": "opcion_multiple",
+        "contexto": "En el recreo, un grupo de estudiantes de segundo grado no deja jugar a los de primero en las canchas argumentando que 'son más grandes'.",
+        "pregunta": "¿Qué principio de convivencia pacífica se está vulnerando?",
+        "opciones": [
+          "El derecho a la propiedad privada.",
+          "La equidad, la inclusión y el respeto a los demás.",
+          "El valor de la competencia extrema.",
+          "La jerarquía escolar por edades."
+        ],
+        "respuesta_correcta": "La equidad, la inclusión y el respeto a los demás.",
+        "explicacion": "Excluir a otros basada en edad u otra condición rompe con el trato digno y el uso compartido y pacífico de los espacios."
+      },
+      {
+        "id": "q18",
+        "value": 300,
+        "type": "opcion_multiple",
+        "contexto": "Para el proyecto de 'Vida Saludable', los alumnos diseñan un menú basado en el 'Plato del Bien Comer' para la tiendita escolar.",
+        "pregunta": "¿Cuál de las siguientes es una recomendación clave del Plato del Bien Comer mexicano?",
+        "opciones": [
+          "Consumir muchas leguminosas y carnes rojas a diario.",
+          "Abundancia en verduras y frutas; suficiencia en cereales; combinar leguminosas y pocos alimentos de origen animal.",
+          "Eliminar completamente las grasas y azúcares de cualquier tipo.",
+          "Basar la dieta en productos procesados fortificados con vitaminas."
+        ],
+        "respuesta_correcta": "Abundancia en verduras y frutas; suficiencia en cereales; combinar leguminosas y pocos alimentos de origen animal.",
+        "explicacion": "Busca una alimentación equilibrada, priorizando fuentes vegetales y reduciendo el consumo excesivo de carnes y procesados."
+      },
+      {
+        "id": "q19",
+        "value": 400,
+        "type": "opcion_multiple",
+        "contexto": "La secundaria está planeando un proyecto productivo. Se propone crear un huerto escolar o talleres de reparación de bicicletas donde todos participan por igual.",
+        "pregunta": "¿Qué modelo económico orientado al beneficio colectivo e inclusión representa esta iniciativa comunitaria?",
+        "opciones": [
+          "Monopolio corporativo",
+          "Cooperativismo escolar o economía solidaria",
+          "Especulación financiera",
+          "Comercio exterior a gran escala"
+        ],
+        "respuesta_correcta": "Cooperativismo escolar o economía solidaria",
+        "explicacion": "Se basa en el trabajo conjunto, ayuda mutua y distribución equitativa de los beneficios entre la comunidad participante."
+      },
+      {
+        "id": "q20",
+        "value": 500,
+        "type": "opcion_multiple",
+        "contexto": "Un conflicto estalla entre dos grupos del salón por decidir el tema de la obra de teatro escolar; ambos están a punto de los insultos.",
+        "pregunta": "¿Cuál es el mejor método no violento para solucionar este conflicto grupal?",
+        "opciones": [
+          "Que el maestro elija el tema sin escuchar a nadie.",
+          "Echar un volado y quien pierda cede en todo.",
+          "La mediación: buscar a un tercero neutral que facilite el diálogo hacia acuerdos.",
+          "Dejar que discutan hasta que uno de los grupos se rinda."
+        ],
+        "respuesta_correcta": "La mediación: buscar a un tercero neutral que facilite el diálogo hacia acuerdos.",
+        "explicacion": "La mediación empodera a las partes para escucharse y construir acuerdos mutuos con la facilitación de alguien imparcial."
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "name": "Cultura Digital",
+    "questions": [
+      {
+        "id": "q21",
+        "value": 100,
+        "type": "opcion_multiple",
+        "contexto": "Al buscar información para un ensayo sobre cambio climático, un alumno encuentra un sitio web anónimo que afirma que 'el cambio climático es un mito'.",
+        "pregunta": "¿Qué criterio de literacidad digital debe aplicar el estudiante?",
+        "opciones": [
+          "Creer la información si la página tiene un diseño bonito.",
+          "Copiar el texto porque es más corto que otros artículos.",
+          "Verificar la autoría, las fuentes citadas y contrastar con sitios científicos o académicos.",
+          "Compartirlo inmediatamente en sus redes sociales."
+        ],
+        "respuesta_correcta": "Verificar la autoría, las fuentes citadas y contrastar con sitios científicos o académicos.",
+        "explicacion": "Evaluar críticamente la fiabilidad y origen de la información es fundamental para combatir la desinformación en internet."
+      },
+      {
+        "id": "q22",
+        "value": 200,
+        "type": "opcion_multiple",
+        "contexto": "Varios estudiantes crean un grupo de mensajería, pero uno de ellos empieza a mandar burlas persistentes (memes despectivos) sobre la apariencia de una compañera.",
+        "pregunta": "¿A qué fenómeno de violencia digital corresponde esta acción?",
+        "opciones": [
+          "Cyberbullying (Ciberacoso)",
+          "Phishing (Suplantación de identidad)",
+          "Libertad de expresión extrema",
+          "Hackeo de software"
+        ],
+        "respuesta_correcta": "Cyberbullying (Ciberacoso)",
+        "explicacion": "Es el acoso psicológico efectuado a través de medios digitales, afectando gravemente la integridad y dignidad de la víctima."
+      },
+      {
+        "id": "q23",
+        "value": 300,
+        "type": "opcion_multiple",
+        "contexto": "Para realizar una presentación, un equipo descarga imágenes de un artista, recortando su firma para hacerlas pasar como dibujos propios.",
+        "pregunta": "¿Qué principio de ética digital y derechos de autor están violando?",
+        "opciones": [
+          "El derecho a la privacidad.",
+          "El plagio y el no reconocimiento de la autoría intelectual ajena.",
+          "La libertad de distribución gratuita.",
+          "El open source (Código abierto)."
+        ],
+        "respuesta_correcta": "El plagio y el no reconocimiento de la autoría intelectual ajena.",
+        "explicacion": "Utilizar la obra creativa de otra persona sin dar el crédito correspondiente o asumiéndola como propia es plagio."
+      },
+      {
+        "id": "q24",
+        "value": 400,
+        "type": "opcion_multiple",
+        "contexto": "Los alumnos están aprendiendo a programar un brazo robótico en el laboratorio virtual para que mueva bloques de colores de un lugar a otro.",
+        "pregunta": "¿Qué habilidad cognitiva (del pensamiento) están desarrollando principalmente al aprender a programar?",
+        "opciones": [
+          "Pensamiento computacional: dividir un problema en pasos lógicos y estructurados.",
+          "Memorización visual de colores abstractos.",
+          "Habilidad puramente mecánica para ensamblar hardware.",
+          "Redacción de textos creativos y literarios."
+        ],
+        "respuesta_correcta": "Pensamiento computacional: dividir un problema en pasos lógicos y estructurados.",
+        "explicacion": "El pensamiento computacional implica formular problemas y soluciones de manera que una computadora (o humano) pueda ejecutarlos eficazmente (algoritmos)."
+      },
+      {
+        "id": "q25",
+        "value": 500,
+        "type": "opcion_multiple",
+        "contexto": "Al descargar una aplicación de juegos gratis en el teléfono celular, el programa solicita acceso a la cámara, micrófono y ubicación en todo momento, a pesar de ser un juego de cartas simple.",
+        "pregunta": "¿Qué aspecto de la ciudadanía y seguridad digital requiere atención aquí?",
+        "opciones": [
+          "Aceptar todo porque el juego es gratis.",
+          "El análisis del espacio de almacenamiento del teléfono.",
+          "La privacidad de los datos personales y los permisos abusivos de las aplicaciones comerciales.",
+          "Considerar si la interfaz de usuario tiene modo oscuro."
+        ],
+        "respuesta_correcta": "La privacidad de los datos personales y los permisos abusivos de las aplicaciones comerciales.",
+        "explicacion": "Muchas apps recolectan datos innecesarios ('datificación') con fines de lucro masivo, vulnerando la privacidad del usuario; es vital leer y gestionar los permisos de las apps."
+      }
+    ]
+  }
+]
